@@ -1,15 +1,22 @@
-version: 2.1.13
+version: 2.1.14
 files:
-  - url: AVESTIQ-Alumnos-Setup-2.1.13.exe
-    sha512: tBS3zlihPoE+cPJjsko7AUXINp3sqSVnLFO+1qowxfLVdFU9Ds8YOJTrYCNSKRKuX4ZZVYiXs9N+ULR/annfFg==
-    size: 100867459
-path: AVESTIQ-Alumnos-Setup-2.1.13.exe
-sha512: tBS3zlihPoE+cPJjsko7AUXINp3sqSVnLFO+1qowxfLVdFU9Ds8YOJTrYCNSKRKuX4ZZVYiXs9N+ULR/annfFg==
+  - url: AVESTIQ-Alumnos-Setup-2.1.14.exe
+    sha512: NcMUFyn2QnO65aye19pzQh2w4m+1udeebHVsMjtTdbk1ofmFnV7dEWMTxmQdjhdIEI+WtKOmhq12YyGeSZ2X1A==
+    size: 100908908
+path: AVESTIQ-Alumnos-Setup-2.1.14.exe
+sha512: NcMUFyn2QnO65aye19pzQh2w4m+1udeebHVsMjtTdbk1ofmFnV7dEWMTxmQdjhdIEI+WtKOmhq12YyGeSZ2X1A==
 releaseNotes: |
-  Bienvenido a AVESTIQ Alumnos
+  Novedades de AVESTIQ Alumnos 2.1.14
+
+  • 📒 Varios backtests: «+ Nuevo backtest» en Backtest manual. Cada uno guarda sus meses aparte
+  • ⚖️ Comparar dos backtests: entrada, stop y cuál es más fácil de repetir. Los TP no deciden
+  • 🔧 Optimizar: prueba cambios, los comprueba en los últimos días y tu Claude te da sus conclusiones
+  • 🏁 Challenge en el Simulador: evaluación, drawdown, fondeo y retiros
+
+  De la 2.1.13:
 
   • 👥 Backtest grupal vela a vela: cada uno dice si entraría y las velas ponen el resultado
   • 📚 Sesiones: lo que hagan en la pantalla de otro queda también en tu app, con tus aciertos
   • 📅 Pasa tus entradas a tu mes con un botón
   • 🔑 Licencia gratis de 1 año para tu equipo
-releaseDate: '2026-12-28T15:10:21.657Z'
+releaseDate: '2026-12-28T21:49:15.304Z'
