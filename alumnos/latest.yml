@@ -1,0 +1,15 @@
+version: 2.1.13
+files:
+  - url: AVESTIQ-Alumnos-Setup-2.1.13.exe
+    sha512: tBS3zlihPoE+cPJjsko7AUXINp3sqSVnLFO+1qowxfLVdFU9Ds8YOJTrYCNSKRKuX4ZZVYiXs9N+ULR/annfFg==
+    size: 100867459
+path: AVESTIQ-Alumnos-Setup-2.1.13.exe
+sha512: tBS3zlihPoE+cPJjsko7AUXINp3sqSVnLFO+1qowxfLVdFU9Ds8YOJTrYCNSKRKuX4ZZVYiXs9N+ULR/annfFg==
+releaseNotes: |
+  Bienvenido a AVESTIQ Alumnos
+
+  • 👥 Backtest grupal vela a vela: cada uno dice si entraría y las velas ponen el resultado
+  • 📚 Sesiones: lo que hagan en la pantalla de otro queda también en tu app, con tus aciertos
+  • 📅 Pasa tus entradas a tu mes con un botón
+  • 🔑 Licencia gratis de 1 año para tu equipo
+releaseDate: '2026-12-28T15:10:21.657Z'

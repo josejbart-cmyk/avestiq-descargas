@@ -4,6 +4,6 @@ Instaladores de la app de escritorio para Windows y Mac. La app se actualiza sol
 
 - Clientes (Windows): **2.1.11** → `AVESTIQ-Trading-Setup-2.1.11.exe`
 - Clientes (Mac): **2.1.11** → `AVESTIQ-Trading-Mac-2.1.11.zip`
-- Propietario (Windows): **2.1.12** → `AVESTIQ-Propietario-Setup-2.1.12.exe`
+- Propietario (Windows): **2.1.13** → `AVESTIQ-Propietario-Setup-2.1.13.exe`
 - Instalación: ejecuta el instalador; crea el icono en el escritorio y en el menú Inicio. Tus datos y tu configuración se conservan al actualizar.
 - Windows puede avisar de «editor desconocido» (la app aún no lleva firma de código): pulsa «Más información» → «Ejecutar de todas formas».
