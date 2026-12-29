@@ -1,12 +1,33 @@
-version: 2.1.17
+version: 2.1.18
 files:
-  - url: AVESTIQ-Alumnos-Setup-2.1.17.exe
-    sha512: EsAz6zJJwoaGhZGd9TquHN3pWx+72xHW+tfQnLlDMI5BdeAggzpNDV0iOgA3tQZfaXw2JZSt/ghguW19KWVlXQ==
-    size: 101125736
-path: AVESTIQ-Alumnos-Setup-2.1.17.exe
-sha512: EsAz6zJJwoaGhZGd9TquHN3pWx+72xHW+tfQnLlDMI5BdeAggzpNDV0iOgA3tQZfaXw2JZSt/ghguW19KWVlXQ==
+  - url: AVESTIQ-Alumnos-Setup-2.1.18.exe
+    sha512: sghygbBNeP7HPl7fwge8e1I6cv/4JFwBWYhQU/QqYlMKlRBXHMu/Y1tOTAPb8AfmNLvdP4/5o99V42WZMAl7ng==
+    size: 101158466
+path: AVESTIQ-Alumnos-Setup-2.1.18.exe
+sha512: sghygbBNeP7HPl7fwge8e1I6cv/4JFwBWYhQU/QqYlMKlRBXHMu/Y1tOTAPb8AfmNLvdP4/5o99V42WZMAl7ng==
 releaseNotes: |
-  Novedades de AVESTIQ Alumnos 2.1.17
+  Novedades de AVESTIQ Alumnos 2.1.18
+
+  • 🖐️ Operar: marca tu entrada y tu stop en el gráfico y AVESTIQ calcula los contratos
+  • 👁️ Operativa manual: sigue tu trade en vivo sin botones que tentar
+  • 🛑 Límites del día: riesgo, objetivo y máximo de stops, por cuenta. Al aceptarlos no se cambian hasta mañana
+  • 🚨 Alarma si mueves el SL, y opción de que vuelva solo a su sitio en 1 minuto
+  • ⏳ Pausa después de cerrar un trade, con contador
+  • 📰 Sin entradas 10 minutos antes y después de una noticia fuerte
+  • 📓 El Journal se llena solo: cada trade cerrado en TopstepX se anota sin que hagas nada, y con foto si tienes abierta Operativa manual. Lo que ya tenías anotado sigue igual
+  • 🏅 Certificado «Día con disciplina»
+
+  Cómo probarlo (empieza con una cuenta de práctica de TopstepX):
+
+  1. Conecta tu cuenta y abre Operar
+  2. Pon tus límites y acéptalos
+  3. Haz un trade y mueve el SL desde TopstepX: tiene que sonar la alarma y volver a su sitio
+  4. Cierra y comprueba que la pausa apaga Comprar y Vender. Cerrar siempre se puede
+  5. Si algo falla, manda una captura con la hora
+
+  La app tiene que estar abierta en el ordenador. En una cuenta real, las órdenes están apagadas hasta que tú las permitas en esa cuenta.
+
+  De la 2.1.17:
 
   • 🏅 Certificados nuevos: Un trade, Cuenta fondeada y Resumen del mes. El dinero sale oculto y tú decides si lo enseñas. En Journal → Más → Certificados
   • 📺 «Parabrisas» ahora se llama «En vivo»
@@ -40,4 +61,4 @@ releaseNotes: |
   • 📚 Sesiones: lo que hagan en la pantalla de otro queda también en tu app, con tus aciertos
   • 📅 Pasa tus entradas a tu mes con un botón
   • 🔑 Licencia gratis de 1 año para tu equipo
-releaseDate: '2026-12-29T19:45:20.390Z'
+releaseDate: '2026-12-29T21:45:23.182Z'
