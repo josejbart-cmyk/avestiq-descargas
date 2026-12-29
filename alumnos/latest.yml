@@ -1,12 +1,18 @@
-version: 2.1.16
+version: 2.1.17
 files:
-  - url: AVESTIQ-Alumnos-Setup-2.1.16.exe
-    sha512: ILkk2XWBsZw0XDfp5r6056rS0Gu6IeCqiJ2okmhYe8U5bIdewLL0I2kxiW/hnP1LgiMTe3rKwicxA4vzePUtvA==
-    size: 101095245
-path: AVESTIQ-Alumnos-Setup-2.1.16.exe
-sha512: ILkk2XWBsZw0XDfp5r6056rS0Gu6IeCqiJ2okmhYe8U5bIdewLL0I2kxiW/hnP1LgiMTe3rKwicxA4vzePUtvA==
+  - url: AVESTIQ-Alumnos-Setup-2.1.17.exe
+    sha512: EsAz6zJJwoaGhZGd9TquHN3pWx+72xHW+tfQnLlDMI5BdeAggzpNDV0iOgA3tQZfaXw2JZSt/ghguW19KWVlXQ==
+    size: 101125736
+path: AVESTIQ-Alumnos-Setup-2.1.17.exe
+sha512: EsAz6zJJwoaGhZGd9TquHN3pWx+72xHW+tfQnLlDMI5BdeAggzpNDV0iOgA3tQZfaXw2JZSt/ghguW19KWVlXQ==
 releaseNotes: |
-  Novedades de AVESTIQ Alumnos 2.1.16
+  Novedades de AVESTIQ Alumnos 2.1.17
+
+  • 🏅 Certificados nuevos: Un trade, Cuenta fondeada y Resumen del mes. El dinero sale oculto y tú decides si lo enseñas. En Journal → Más → Certificados
+  • 📺 «Parabrisas» ahora se llama «En vivo»
+  • 🧪 Laboratorio más claro: empieza por «¿Qué quieres hacer?», y el chat de Claude está a la vista en Backtest manual
+
+  De la 2.1.16:
 
   • 🔘 Dos interruptores en el parabrisas: «Parabrisas» y «Bots», cada uno dice si está encendido o apagado
   • 🤖 Con los bots apagados, las misiones lo dicen en vez de «Armada»
@@ -34,4 +40,4 @@ releaseNotes: |
   • 📚 Sesiones: lo que hagan en la pantalla de otro queda también en tu app, con tus aciertos
   • 📅 Pasa tus entradas a tu mes con un botón
   • 🔑 Licencia gratis de 1 año para tu equipo
-releaseDate: '2026-12-29T15:26:10.524Z'
+releaseDate: '2026-12-29T19:45:20.390Z'
