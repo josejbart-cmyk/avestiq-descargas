@@ -1,12 +1,19 @@
-version: 2.1.15
+version: 2.1.16
 files:
-  - url: AVESTIQ-Alumnos-Setup-2.1.15.exe
-    sha512: wkWKeIQoRlYl9bIVpKXeR5GCdYi65zq4LqKCP0dL+KVyGDoduipEGEAkyQAsazHH4r6QYgSbvpgZWV4KHLXEVw==
-    size: 101071107
-path: AVESTIQ-Alumnos-Setup-2.1.15.exe
-sha512: wkWKeIQoRlYl9bIVpKXeR5GCdYi65zq4LqKCP0dL+KVyGDoduipEGEAkyQAsazHH4r6QYgSbvpgZWV4KHLXEVw==
+  - url: AVESTIQ-Alumnos-Setup-2.1.16.exe
+    sha512: ILkk2XWBsZw0XDfp5r6056rS0Gu6IeCqiJ2okmhYe8U5bIdewLL0I2kxiW/hnP1LgiMTe3rKwicxA4vzePUtvA==
+    size: 101095245
+path: AVESTIQ-Alumnos-Setup-2.1.16.exe
+sha512: ILkk2XWBsZw0XDfp5r6056rS0Gu6IeCqiJ2okmhYe8U5bIdewLL0I2kxiW/hnP1LgiMTe3rKwicxA4vzePUtvA==
 releaseNotes: |
-  Novedades de AVESTIQ Alumnos 2.1.15
+  Novedades de AVESTIQ Alumnos 2.1.16
+
+  • 🔘 Dos interruptores en el parabrisas: «Parabrisas» y «Bots», cada uno dice si está encendido o apagado
+  • 🤖 Con los bots apagados, las misiones lo dicen en vez de «Armada»
+  • 🕐 Sesión del reloj: Pre New York (5 a 8), New York (8 a 12) y Post New York (12 a 15)
+  • 🖼️ Icono de AVESTIQ en la barra de Windows
+
+  De la 2.1.15:
 
   • 👥 Sesión en pareja: dos personas marcan el mismo día, hablando o a ciegas, mes a mes y con estadística
   • 📈 Mi año: ya no se queda congelado al escribir una fecha y se entiende de un vistazo
@@ -27,4 +34,4 @@ releaseNotes: |
   • 📚 Sesiones: lo que hagan en la pantalla de otro queda también en tu app, con tus aciertos
   • 📅 Pasa tus entradas a tu mes con un botón
   • 🔑 Licencia gratis de 1 año para tu equipo
-releaseDate: '2026-12-29T14:05:35.310Z'
+releaseDate: '2026-12-29T15:26:10.524Z'
