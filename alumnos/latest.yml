@@ -1,12 +1,20 @@
-version: 2.1.14
+version: 2.1.15
 files:
-  - url: AVESTIQ-Alumnos-Setup-2.1.14.exe
-    sha512: NcMUFyn2QnO65aye19pzQh2w4m+1udeebHVsMjtTdbk1ofmFnV7dEWMTxmQdjhdIEI+WtKOmhq12YyGeSZ2X1A==
-    size: 100908908
-path: AVESTIQ-Alumnos-Setup-2.1.14.exe
-sha512: NcMUFyn2QnO65aye19pzQh2w4m+1udeebHVsMjtTdbk1ofmFnV7dEWMTxmQdjhdIEI+WtKOmhq12YyGeSZ2X1A==
+  - url: AVESTIQ-Alumnos-Setup-2.1.15.exe
+    sha512: wkWKeIQoRlYl9bIVpKXeR5GCdYi65zq4LqKCP0dL+KVyGDoduipEGEAkyQAsazHH4r6QYgSbvpgZWV4KHLXEVw==
+    size: 101071107
+path: AVESTIQ-Alumnos-Setup-2.1.15.exe
+sha512: wkWKeIQoRlYl9bIVpKXeR5GCdYi65zq4LqKCP0dL+KVyGDoduipEGEAkyQAsazHH4r6QYgSbvpgZWV4KHLXEVw==
 releaseNotes: |
-  Novedades de AVESTIQ Alumnos 2.1.14
+  Novedades de AVESTIQ Alumnos 2.1.15
+
+  • 👥 Sesión en pareja: dos personas marcan el mismo día, hablando o a ciegas, mes a mes y con estadística
+  • 📈 Mi año: ya no se queda congelado al escribir una fecha y se entiende de un vistazo
+  • 🖥️ Parabrisas sin bots: «Iniciar» enciende el parabrisas y los bots tienen su propio botón. Con «Bots apagados» ves la gráfica en vivo (TopstepX) y no opera ninguno
+  • 🌍 Ruso (una parte de la app)
+  • 🛡️ Órdenes manuales en varias cuentas: la app vigila sin pasarse del límite de peticiones de TopstepX
+
+  De la 2.1.14:
 
   • 📒 Varios backtests: «+ Nuevo backtest» en Backtest manual. Cada uno guarda sus meses aparte
   • ⚖️ Comparar dos backtests: entrada, stop y cuál es más fácil de repetir. Los TP no deciden
@@ -19,4 +27,4 @@ releaseNotes: |
   • 📚 Sesiones: lo que hagan en la pantalla de otro queda también en tu app, con tus aciertos
   • 📅 Pasa tus entradas a tu mes con un botón
   • 🔑 Licencia gratis de 1 año para tu equipo
-releaseDate: '2026-12-28T21:49:15.304Z'
+releaseDate: '2026-12-29T14:05:35.310Z'
