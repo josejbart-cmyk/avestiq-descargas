@@ -1,12 +1,21 @@
-version: 2.1.18
+version: 2.1.19
 files:
-  - url: AVESTIQ-Alumnos-Setup-2.1.18.exe
-    sha512: sghygbBNeP7HPl7fwge8e1I6cv/4JFwBWYhQU/QqYlMKlRBXHMu/Y1tOTAPb8AfmNLvdP4/5o99V42WZMAl7ng==
-    size: 101158466
-path: AVESTIQ-Alumnos-Setup-2.1.18.exe
-sha512: sghygbBNeP7HPl7fwge8e1I6cv/4JFwBWYhQU/QqYlMKlRBXHMu/Y1tOTAPb8AfmNLvdP4/5o99V42WZMAl7ng==
+  - url: AVESTIQ-Alumnos-Setup-2.1.19.exe
+    sha512: Httr2Okysvxpw5TfPkqn2L8m8SnFucvPh29KctVvqPp1bhLXZbjXcamIKIa71WP6almRo4XOgbTEYvaSO7dV6w==
+    size: 101275662
+path: AVESTIQ-Alumnos-Setup-2.1.19.exe
+sha512: Httr2Okysvxpw5TfPkqn2L8m8SnFucvPh29KctVvqPp1bhLXZbjXcamIKIa71WP6almRo4XOgbTEYvaSO7dV6w==
 releaseNotes: |
-  Novedades de AVESTIQ Alumnos 2.1.18
+  Novedades de AVESTIQ Alumnos 2.1.19
+
+  • 👥 Compartir con mi mentor (en Más): tú decides si tu mentor ve tus trades, tu nota y tu backtest. Viene apagado. El dinero solo sale si lo marcas, y nunca salen claves, números de cuenta ni lo que escribes en tus notas. Si lo apagas, se borra
+  • 🛑 Si mueves el SL ya no se pone la pantalla roja: sale un aviso encima
+  • 💵 Ves cuánto te costó, o te ahorró, tocar el SL
+  • 🎛️ Operativa manual: eliges las cuentas junto a COMPRAR y VENDER
+
+  La primera vez que compartas puede pedirte tu licencia de alumno: pégala una vez y listo.
+
+  De la 2.1.18:
 
   • 🖐️ Operar: marca tu entrada y tu stop en el gráfico y AVESTIQ calcula los contratos
   • 👁️ Operativa manual: sigue tu trade en vivo sin botones que tentar
@@ -61,4 +70,4 @@ releaseNotes: |
   • 📚 Sesiones: lo que hagan en la pantalla de otro queda también en tu app, con tus aciertos
   • 📅 Pasa tus entradas a tu mes con un botón
   • 🔑 Licencia gratis de 1 año para tu equipo
-releaseDate: '2026-12-29T21:45:23.182Z'
+releaseDate: '2027-01-01T19:07:21.201Z'
