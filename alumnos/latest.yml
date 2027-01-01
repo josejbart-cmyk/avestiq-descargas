@@ -1,12 +1,22 @@
-version: 2.1.19
+version: 2.1.20
 files:
-  - url: AVESTIQ-Alumnos-Setup-2.1.19.exe
-    sha512: Httr2Okysvxpw5TfPkqn2L8m8SnFucvPh29KctVvqPp1bhLXZbjXcamIKIa71WP6almRo4XOgbTEYvaSO7dV6w==
-    size: 101275662
-path: AVESTIQ-Alumnos-Setup-2.1.19.exe
-sha512: Httr2Okysvxpw5TfPkqn2L8m8SnFucvPh29KctVvqPp1bhLXZbjXcamIKIa71WP6almRo4XOgbTEYvaSO7dV6w==
+  - url: AVESTIQ-Alumnos-Setup-2.1.20.exe
+    sha512: wlvSHxTSv8UODVWL7E7FEyhwiyUBJ8eRmkX2uTOsrhk0jedffg41N1RabYeEkRMmUzsOVHW0EO2cCabgAOna1Q==
+    size: 101283035
+path: AVESTIQ-Alumnos-Setup-2.1.20.exe
+sha512: wlvSHxTSv8UODVWL7E7FEyhwiyUBJ8eRmkX2uTOsrhk0jedffg41N1RabYeEkRMmUzsOVHW0EO2cCabgAOna1Q==
 releaseNotes: |
-  Novedades de AVESTIQ Alumnos 2.1.19
+  Novedades de AVESTIQ Alumnos 2.1.20
+
+  • 📱 La app móvil ahora tiene las pantallas del PC: Operar, Journal, Bots, Finanzas y Más
+  • 🎯 Límites en el teléfono: tu contador de pausa, tus trades del día y tu nota
+  • 📓 Journal en el teléfono: tu mes, tus trades y el calendario
+  • 💰 Finanzas en el teléfono: lo que pones y lo que cobras. Solo cifras, sin notas
+  • 🔴 El PÁNICO está en todas las pantallas. Desde el teléfono no se abren trades a mano
+
+  El ordenador tiene que estar encendido con AVESTIQ abierto: el teléfono recibe los datos de ahí.
+
+  De la 2.1.19:
 
   • 👥 Compartir con mi mentor (en Más): tú decides si tu mentor ve tus trades, tu nota y tu backtest. Viene apagado. El dinero solo sale si lo marcas, y nunca salen claves, números de cuenta ni lo que escribes en tus notas. Si lo apagas, se borra
   • 🛑 Si mueves el SL ya no se pone la pantalla roja: sale un aviso encima
@@ -70,4 +80,4 @@ releaseNotes: |
   • 📚 Sesiones: lo que hagan en la pantalla de otro queda también en tu app, con tus aciertos
   • 📅 Pasa tus entradas a tu mes con un botón
   • 🔑 Licencia gratis de 1 año para tu equipo
-releaseDate: '2027-01-01T19:07:21.201Z'
+releaseDate: '2027-01-01T21:28:50.160Z'
